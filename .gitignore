@@ -47,3 +47,4 @@ $RECYCLE.BIN/
 **/.venv/
 **/venv/
 code-analyzer-results.html
+delta/
