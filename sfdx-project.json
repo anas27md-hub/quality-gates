@@ -3,10 +3,32 @@
     {
       "path": "force-app",
       "default": true
+    },
+    {
+      "path": "hello-pkg",
+      "package": "hello-pkg",
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "default": false
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "hello-pkg",
+      "default": false,
+      "package": "hello-pkg1",
+      "versionDescription": ""
     }
   ],
   "name": "quality-gates",
   "namespace": "",
+  "packageAliases": {
+    "hello-pkg": "0Hofj0000006psfCAA",
+    "hello-pkg@0.1.0-1": "04tfj000000vi7ZAAQ",
+    "hello-pkg@0.1.0-2": "04tfj000000viCPAAY",
+    "hello-pkg1": "0Hofj0000006puHCAQ",
+    "hello-pkg@0.1.0-3": "04tfj000000viE1AAI"
+  },
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"
 }

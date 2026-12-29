@@ -2,8 +2,8 @@
 <CustomField>
     <fullName>Tip_Amount__c</fullName>
     <type>Currency</type>
-    <precision>2</precision>
-    <scale>16</scale>
+    <precision>18</precision>
+    <scale>2</scale>
     <inlineHelpText />
     <required>true</required>
     <description>this feild is for tips</description>
