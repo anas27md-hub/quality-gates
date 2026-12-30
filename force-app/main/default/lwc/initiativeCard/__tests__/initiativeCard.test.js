@@ -11,7 +11,7 @@ describe("c-initiative-card", () => {
     const element = createElement("c-initiative-card", { is: InitiativeCard });
     document.body.appendChild(element);
     const card = element.shadowRoot.querySelector("lightning-card");
-    expect(card.title).toBe("Initiative");
+    expect(card.title).toBe("wrong");
   });
 
   it("shows the tagline", () => {
